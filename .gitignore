@@ -12,6 +12,9 @@ venv/
 env/
 docs/build/
 build/
-
+.pytest_cache/
 my_rules
 *.swp
+*~
+config.bat
+node_modules
